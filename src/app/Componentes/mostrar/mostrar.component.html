@@ -1,0 +1,22 @@
+<div class="container">
+    <div class="alert alert-secondary" role="alert">Mostrar Registros</div>
+    <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">ITEM</th>
+      <th scope="col">PADRE</th>
+      <th scope="col">ACCESO</th>
+      <th scope="col">RUTA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!--<Declarar un ciclo para mostrar todos los registros en la tabla">-->
+    <tr *ngFor="let g of registrosBd">
+      <th scope="row">{{g.item}}</th>
+      <td>{{g.padre}}</td>
+      <td>{{g.accecso}}</td>
+      <td>{{g.ruta}}</td>
+    </tr>
+  </tbody>
+</table>
+</div>
